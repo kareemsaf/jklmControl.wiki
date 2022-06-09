@@ -9,6 +9,7 @@ There are a couple of steps you need to do in order to make jklmControl work.
 5. In the new file, edit it and type in `import jklmControl`.
 6. Edit the new file and use any function you want, and congrats! You've successfully used jklmControl!
 
-However, if you are new to the module, instead of doing step 6, you can type in `chat("Hello world!")`.
+However, if you are new to the module, instead of doing step 6, you can type in `chat("Hello world!")`.  
+To know the functions in jklmControl, go to [this page](https://github.com/kareemsaf/jklmControl/wiki/Home).
 
 Do all the steps above, and you're ready!
