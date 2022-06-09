@@ -1,2 +1,2 @@
 Hey, it's me, Kareem. I made this module if you didn't know, so just a quick tip:  
-If you want to report an issue or suggest an idea, go to [the issues page](https://github.com/kareemsaf/jklmControl/issues).
+If you want to report any issues or suggest an idea, go to [the issues page](https://github.com/kareemsaf/jklmControl/issues).
