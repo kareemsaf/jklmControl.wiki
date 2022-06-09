@@ -9,10 +9,10 @@ Examples of jklmControl:
 `jklmControl.chat("This is an example.") #Example 1`  
 `jklmControl.set_greet("This is an example."); jklmControl.send_greet() #Example 2`
 
-Documentation:
-`chat(contents="") - Sends a message in JKLM.FUN.`
-`set_greet(greeting) - Sets your current greeting.`
-`send_greet(greeting) - Sends your current greeting.`
+Documentation:  
+`chat(contents="") - Sends a message in JKLM.FUN.`  
+`set_greet(greeting) - Sets your current greeting.`  
+`send_greet(greeting) - Sends your current greeting.`  
 
 
 
