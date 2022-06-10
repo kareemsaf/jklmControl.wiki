@@ -13,6 +13,9 @@ Documentation:
 `chat(contents="") - Sends a message in JKLM.FUN.`  
 `set_greet(greeting) - Sets your current greeting.`  
 `send_greet(greeting) - Sends your current greeting.`  
+`typein(word) - Types a word in the word box to not explode.`  
+`wlist(letters) - Gets a word from the word list that has letters.`  
+
 
 
 
